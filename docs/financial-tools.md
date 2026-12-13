@@ -54,6 +54,11 @@ Using financial tools can simplify the process of managing your finances, tracki
 - **Benefits**: Purpose-built for the Australian tax system, focuses on audit readiness and maximizing legal deductions.
 - **Website**: [ReceiptClaimer](https://receiptclaimer.com.au)
 
+### AU ABN & Xero/MYOB/Cin7 GST Invoice Validator (Free Browser Tool + MIT CLI)
+- **Features**: 100% browser-side ATO Modulus-89 ABN checksum validator, GST Act 1999 s 29-70 threshold check (A$82.50 and A$1,000), mixed GST vs GST-free calculator, and downloadable 24-fixture JSON test suite plus MIT Node CLI (`au-gst-invoice-validator`).
+- **Benefits**: Zero sign-up and zero data leaves your browser; helps Australian contractors and SMB developers catch OCR ABN errors, 47% No-ABN withholding triggers, and naive Total/11 BAS mistakes before posting to Xero or MYOB.
+- **Website**: [AU Xero, MYOB & Cin7 Invoice & GST Validator](https://theaiconsultancy.com.au/xero-myob-cin7-ai-invoice-gst-benchmark-australia/) | [MIT CLI on GitHub](https://github.com/jeremy665/au-gst-invoice-validator)
+
 ## Cloud Storage and Backup Solutions 🔒
 
 ### Google Drive
