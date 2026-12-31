@@ -54,6 +54,11 @@ Using financial tools can simplify the process of managing your finances, tracki
 - **Benefits**: Purpose-built for the Australian tax system, focuses on audit readiness and maximizing legal deductions.
 - **Website**: [ReceiptClaimer](https://receiptclaimer.com.au)
 
+### HealthCoverCompare Australia (MLS & Rebate Calculator)
+- **Features**: Browser-local 2026–27 ATO Medicare Levy Surcharge (MLS) income add-back calculator, Private Health Insurance Rebate tier calculator, and whole-of-market PHIS comparison across all 47 Australian health funds (with CC BY 3.0 AU open datasets).
+- **Benefits**: Free with zero phone-number or email walls; helps high-income Australian tech professionals compare their 1.0%–1.5% MLS tax liability against the cheapest complying Basic+ hospital policy in their state.
+- **Website**: [HealthCoverCompare Australia](https://healthcovercompare.com.au/)
+
 ## Cloud Storage and Backup Solutions 🔒
 
 ### Google Drive

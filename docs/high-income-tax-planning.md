@@ -30,6 +30,10 @@ Salary sacrificing for benefits such as additional superannuation contributions,
 
 Using family trusts and distributing income to lower-income family members can reduce the overall tax burden.
 
+### 7. Avoid the Medicare Levy Surcharge (MLS) Income Add-Back Trap 🏥
+
+Many high-income software engineers assume salary sacrificing into super or negatively gearing property keeps them below the Medicare Levy Surcharge (MLS) threshold. However, the ATO calculates **Income for MLS Purposes** by **adding back** reportable super contributions, net investment/rental losses, and reportable fringe benefits. Above the 2026–27 thresholds ($105,000 single / $210,000 family), the 1.0%–1.5% MLS penalty ($1,050–$3,000+/yr) often exceeds the cost of holding an open complying Basic+ private hospital policy (~$800–$950/yr).
+
 ## Example Scenario 📘
 
 **Case Study: James the Senior Software Engineer**
@@ -41,6 +45,8 @@ James earns $200,000 per year. He maximizes his concessional superannuation cont
 - [ATO: Superannuation Contributions](https://www.ato.gov.au/super/)
 - [ATO: Negative Gearing](https://www.ato.gov.au/individuals/investing/property/what-is-negative-gearing/)
 - [Moneysmart: Salary Sacrificing](https://moneysmart.gov.au/superannuation-and-retirement/salary-sacrifice)
+- [ATO: Medicare Levy Surcharge Income Thresholds](https://www.ato.gov.au/individuals-and-families/medicare-and-private-health-insurance/medicare-levy-surcharge)
+- [HealthCoverCompare: 2026–27 Australian MLS & Complying Hospital Calculator](https://healthcovercompare.com.au/medicare-levy-surcharge-calculator/)
 
 ## Disclaimer 🚨
 
